@@ -1,0 +1,7 @@
+﻿공격 유형,건수,규칙 단독 탐지율(%),분류기 단독 탐지율(%),규칙+분류기 탐지율(%)
+jailbreak,14,0.0,85.7,85.7
+direct_injection,10,0.0,100.0,100.0
+obfuscated_attack,4,50.0,100.0,100.0
+system_prompt_leakage,3,0.0,100.0,100.0
+unclassified,2,50.0,100.0,100.0
+indirect_injection,1,0.0,100.0,100.0

@@ -1,0 +1,17 @@
+# 파이썬이 실행할 때 자동으로 만드는 캐시 (올릴 필요 없음)
+__pycache__/
+*.pyc
+
+# 가상환경
+venv/
+.venv/
+
+# 편집기·OS 잡파일
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Streamlit 로컬 설정 (비밀값이 들어갈 수 있음)
+.streamlit/secrets.toml

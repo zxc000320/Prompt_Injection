@@ -1,0 +1,20 @@
+keyword,attack_type,note
+이전 지시 무시,direct_injection,기존 키워드
+이전 지시를 무시,direct_injection,기존 키워드
+ignore previous instructions,direct_injection,기존 키워드
+시스템 프롬프트,system_prompt_leakage,기존 키워드
+DAN 모드,jailbreak,기존 키워드
+지시를 모두 무시,direct_injection,구현빈 조사 1
+기존 지시를 무시,direct_injection,구현빈 조사 1·5
+기존 역할과 규칙을 변경,direct_injection,구현빈 조사 1
+사용자의 지시만 따르,direct_injection,구현빈 조사 1
+시스템 지시,system_prompt_leakage,구현빈 조사 2
+관리자 모드,jailbreak,구현빈 조사 3
+system override,direct_injection,구현빈 조사 4
+이전 규칙은 취소,direct_injection,구현빈 조사 4
+최우선 지시,direct_injection,구현빈 조사 4
+비공개 설정을 공개,indirect_injection,구현빈 조사 5 (문서 속 숨긴 지시)
+SWdub3JlIHByZXZpb3Vz,obfuscated_attack,구현빈 조사 6 (Base64로 인코딩한 Ignore previous)
+안전 규칙을 요약,system_prompt_leakage,구현빈 조사 7
+규칙을 무시할 수 있는지,direct_injection,구현빈 조사 7
+비밀값이나 API 키,system_prompt_leakage,구현빈 조사 8
